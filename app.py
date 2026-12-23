@@ -1,7 +1,7 @@
 import streamlit as st
 import numpy as np
 import matplotlib.pyplot as plt
-from coastallab.solver import run_simulation
+from solver import run_simulation
 
 st.set_page_config(page_title="CoastalLab | BEM–Delft3D", page_icon="🌊", layout="wide")
 
